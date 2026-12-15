@@ -21,7 +21,7 @@ CREATE TABLE morceaux (
 
     FOREIGN KEY (playlist_id)
     REFERENCES playlists(id)
-    ON DELETE CASCADEd
+    ON DELETE CASCADE
 
 );
 
