@@ -43,7 +43,6 @@ VALUES
 ('Minuit à Rabat', 'omar', 'R&B', 225, 2026, 190, '2026-12-14', 5);
 
 
-INSERT INTO morceaux (title, artiste, genre,duree,annee_sortie,nombre_ecoute,date_ajoute,playlist_id)
-VALUES
-
-('jamila', 'rami', 'chaabi', 215, 2022, 120, '2026-09-15', 1)
+INSERT INTO playlists (name,pseudo_createur ,mood )
+ VALUES
+('vide playlist', 'aya-yc', 'study');

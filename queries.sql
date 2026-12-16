@@ -82,7 +82,23 @@ SELECT genre , COUNT(*) AS nb FROM morceaux GROUP BY genre HAVING nb>=3;
 
 -- connaître le nombre de morceaux de chaque playlist
 
+-- **Niveau 5 — Regrouper :**
+
+-- connaître le nombre de morceaux par genre.
+SELECT genre , COUNT(*) AS nb FROM morceaux GROUP BY genre;
+
+-- connaître les écoutes par artiste, du plus au moins
+ SELECT artiste , SUM(nombre_ecoute) AS ecoute_totale FROM morceaux GROUP BY artiste ORDER BY ecoute_totale DESC;
+
+-- voir les genres qui ont au moins 3 morceaux.
+SELECT genre , COUNT(*) AS nb FROM morceaux GROUP BY genre HAVING nb>=3;
+
+-- connaître le nombre de morceaux de chaque playlist
+
 SELECT playlist_id , COUNT(*) AS morceau_totale FROM morceaux GROUP BY playlist_id ;
+
+-- voir les playlists d'au moins 5 morceaux.
+SELECT playlist_id , COUNT(*) AS morceau_totale FROM morceaux GROUP BY playlist_id HAVING morceau_totale>=5;SELECT playlist_id , COUNT(*) AS morceau_totale FROM morceaux GROUP BY playlist_id ;
 
 -- voir les playlists d'au moins 5 morceaux.
 SELECT playlist_id , COUNT(*) AS morceau_totale FROM morceaux GROUP BY playlist_id HAVING morceau_totale>=5;
