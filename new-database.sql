@@ -71,7 +71,7 @@ CREATE TABLE playlist_morceaux (
 -- MOODBASE - INSERTION DES DONNEES
 -- ==========================================
 
-USE moodbase;
+
 
 -- ==========================================
 -- 1. UTILISATEURS
